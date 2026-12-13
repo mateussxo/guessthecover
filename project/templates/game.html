@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/static/style_api.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="/static/script_api.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <div class="capa"><img id="capa" alt="Capa do álbum"></div>
+    <div class="guess">
+      <div class="busca">
+         <svg class="lupa" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+         <circle cx="11" cy="11" r="8"></circle>
+         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+         </svg>
+         <input type="text" id="palpite" placeholder="Search album names" autocomplete="off">
+         <ul id="sugestoes"></ul>
+       </div>
+      <button id="btn" class="btn">Skip</button>
+    </div>
+    <p id="nome"></p>
+    <p id="artista"></p>
+    <button id="novo" class="btn novo">Jogar de novo</button>
+  </main>
+</body>
+</html>
