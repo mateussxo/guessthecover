@@ -1,6 +1,6 @@
 # Guess the Cover
 
-#### Demo video: <https://www.youtube.com/watch?v=e42PU9WFG6g>
+#### https://guessthecover-livid.vercel.app/
 
 A web mini-game for guessing album covers, built with **Python + Flask**. My CS50P final project.
 
