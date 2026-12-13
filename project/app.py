@@ -7,7 +7,6 @@ from functools import lru_cache
 import requests
 from flask import Flask, abort, jsonify, render_template, request, send_file, session
 from PIL import Image
-__import__("lib50")
 
 app = Flask(__name__)
 app.secret_key = "coverkey"
