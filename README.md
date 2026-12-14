@@ -11,14 +11,6 @@ O jogo sorteia um álbum e mostra a capa muito pixelada. O jogador digita o nome
 Acertou: confete, com nome do álbum e artista na tela.
 Acabaram as chances: o jogo revela a resposta, sem confete.
 Jogar novamente sorteia outro álbum sem recarregar a página.
-▶️ Como executar
-bash
-pip install -r requirements.txt
-python project.py
-
-Abra http://127.0.0.1:5000/jogo no navegador. Para rodar os testes: pytest -v.
-
-Requisitos: Python 3 e as bibliotecas do requirements.txt (Flask, Pillow, requests, pytest). É preciso internet: as capas vêm dos servidores da Apple e o confete vem de uma CDN.
 
 📁 Arquivos
 Arquivo	Descrição
