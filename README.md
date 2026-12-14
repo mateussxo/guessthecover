@@ -1,6 +1,6 @@
 # Guess the Cover
 
-Mini-jogo web em Python + Flask. Projeto final do CS50P.
+Mini-jogo web em Python + Flask. 
 
 #### Rodando em: https://guessthecover-livid.vercel.app/
 
